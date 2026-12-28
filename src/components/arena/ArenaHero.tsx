@@ -195,11 +195,7 @@ export function ArenaHero({ onOpenModal }: ArenaHeroProps) {
               className="w-full max-w-md bg-[#14110D] border-2 border-[#D4A62A]/40 rounded-2xl p-6 sm:p-8 shadow-[6px_6px_0px_#6B4F12] relative overflow-hidden"
             >
               {/* Card Header */}
-              <div className="flex items-center justify-between gap-3 pb-5 border-b border-[rgba(212,166,42,0.2)]">
-                <span className="font-mono text-xs uppercase tracking-wider text-[#E8C766] font-black flex items-center gap-1.5">
-                  <span>⚡</span>
-                  <span>DEMO CHAMPIONSHIP</span>
-                </span>
+              <div className="flex items-center justify-end pb-5 border-b border-[rgba(212,166,42,0.2)]">
                 <span className="px-2.5 py-1 rounded-full bg-[#3DDC97]/15 border border-[#3DDC97]/30 text-[#3DDC97] font-mono text-[10px] font-black tracking-wider uppercase">
                   OPEN FOR SIGN-UPS*
                 </span>

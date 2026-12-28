@@ -77,12 +77,6 @@ export function ArenaLeaderboard() {
               THE <span className="gold-metallic-text">LEADERBOARD</span>
             </h2>
           </div>
-
-          {/* Mandatory Prominent Sample Data Notice */}
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#D4A62A]/15 border border-[#D4A62A]/40 font-mono text-[11px] font-black uppercase text-[#E8C766] tracking-wider self-start md:self-end">
-            <span className="w-2 h-2 rounded-full bg-[#E8C766] animate-pulse" />
-            <span>SAMPLE DATA · NOT LIVE RESULTS</span>
-          </div>
         </div>
 
         {/* Contest Switcher Tabs */}
